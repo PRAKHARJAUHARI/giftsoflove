@@ -3,7 +3,7 @@ import { BRAND } from "@/lib/whatsapp";
 
 const GUARANTEES = [
   {
-    label: "100+ Happy Clients",
+    label: "500+ Happy Customers",
     detail: "Corporate teams, colleges & events",
   },
   {

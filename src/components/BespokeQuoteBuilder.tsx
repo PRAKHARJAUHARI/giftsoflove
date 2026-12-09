@@ -8,10 +8,12 @@ import { WhatsAppIcon } from "./Icons";
 const CATEGORIES = [
   "Diaries, Flasks & Office Sets (Show more colors & designs)",
   "Corporate, Festive & Men's Gift Hampers",
+  "MDF Cutouts, Dream Catcher Stands, Acrylic & Resin",
+  "Custom LED Neon Signs, Shop Logos & Event Backdrops",
   "Keychains, Wallets, Passport & Eyewear Covers",
   "Wedding, Couple Rings & Personal Name Gifts",
   "Office Polos, Boutique Pouches & Kids Gifts",
-  "Custom Mixed Corporate Gift Box for My Budget",
+  "Custom Printing Work or Mixed Gift Box",
 ];
 
 const QUANTITIES = [

@@ -7,7 +7,7 @@ export const BRAND = {
   instagramUrl: "https://www.instagram.com/giftsoflove___/",
   youtubeHandle: "@giftsoflovee",
   youtubeUrl: "https://www.youtube.com/@giftsoflovee",
-  verifiedClientsCount: "100+",
+  verifiedClientsCount: "500+",
   location: "New Delhi, India — Delivery Across India",
 } as const;
 

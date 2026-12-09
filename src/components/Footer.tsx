@@ -34,7 +34,7 @@ export default function Footer() {
             </div>
             <p className="text-sm text-beige/75 leading-relaxed max-w-md">
               Corporate and custom gifting studio in India run by {BRAND.founder}.
-              Trusted by {BRAND.verifiedClientsCount} clients with free design
+              Trusted by {BRAND.verifiedClientsCount} customers with free design
               previews before printing and pan-India delivery tracking.
             </p>
           </div>

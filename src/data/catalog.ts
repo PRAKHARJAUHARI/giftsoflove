@@ -2,6 +2,8 @@ export type CategorySlug =
   | "all"
   | "office-sets"
   | "gift-hampers"
+  | "mdf-acrylic-resin"
+  | "neon-signs"
   | "keychains-accessories"
   | "personal-gifts"
   | "apparel-kids";
@@ -39,6 +41,8 @@ export const CATEGORY_FILTERS: CategoryFilter[] = [
   { slug: "all", label: "All Gifts" },
   { slug: "office-sets", label: "Diaries & Office Sets" },
   { slug: "gift-hampers", label: "Gift Hampers" },
+  { slug: "mdf-acrylic-resin", label: "MDF, Acrylic & Resin" },
+  { slug: "neon-signs", label: "Neon Signs & Lights" },
   { slug: "keychains-accessories", label: "Keychains & Accessories" },
   { slug: "personal-gifts", label: "Wedding & Couple Gifts" },
   { slug: "apparel-kids", label: "T-Shirts, Pouches & Kids" },
@@ -99,6 +103,24 @@ export const PRODUCTS: ProductItem[] = [
       "Available in Beige, Navy, Black, Sage Green, Steel, and Grey",
       "Keeps tea, coffee, or water hot and cold for hours",
       "Supplied in bulk for LIC with full logo and tagline print",
+    ],
+  },
+  {
+    id: "bulk-bottles-names",
+    name: "Custom Name Matte Black Steel Bottles (Bulk & Single)",
+    category: "Diaries & Office Sets",
+    categorySlug: "office-sets",
+    image: "/images/bulk-bottles-names.jpg",
+    alt: "Bulk batch of 13 matte black vacuum insulated steel bottles laser engraved with individual team and kids names",
+    shortDescription:
+      "Matte black insulated steel bottles engraved with each person's own name.",
+    turnaround: "3–5 Days",
+    clientProofTag: "Bulk Order Favorite",
+    packaging: "Individual box or bulk carton",
+    highlights: [
+      "Custom laser-engraved with each team member or student's name",
+      "Matte black insulated stainless steel bottle with LED temperature cap",
+      "Ideal for office staff, schools, return gifts, and event teams",
     ],
   },
   {
@@ -245,7 +267,292 @@ export const PRODUCTS: ProductItem[] = [
     ],
   },
 
-  // Category 3: Keychains & Accessories (6)
+  // Category 3: MDF, Acrylic & Resin (10)
+  {
+    id: "mdf-name-collage-frame",
+    name: "Custom MDF Family & Name Photo Collage Frames",
+    category: "MDF, Acrylic & Resin",
+    categorySlug: "mdf-acrylic-resin",
+    image: "/images/mdf-name-collage-frame-1.jpg",
+    gallery: [
+      "/images/mdf-name-collage-frame-1.jpg",
+      "/images/mdf-name-collage-frame-2.jpg",
+      "/images/mdf-family-hearts-collage.jpg",
+      "/images/mdf-family-round-collage.jpg",
+    ],
+    alt: "Laser-cut matte black MDF wall photo collage frames in custom name, red hearts Family, and 14-photo round Family designs",
+    shortDescription:
+      "Laser-cut black MDF wall collage frames in custom name, heart & round styles.",
+    turnaround: "4–6 Days",
+    clientProofTag: "4 Real Styles",
+    packaging: "Bubble-wrapped flat box",
+    highlights: [
+      "Choose custom name cutouts, Family with red hearts, or 14-photo round frame",
+      "Precision laser-cut matte black MDF with golden engraved wishes",
+      "Lightweight wall-ready frame for birthdays, anniversaries, and family walls",
+    ],
+  },
+  {
+    id: "bulk-wooden-engrave-plaques",
+    name: "Laser-Engraved Wooden Portrait & Award Plaques",
+    category: "MDF, Acrylic & Resin",
+    categorySlug: "mdf-acrylic-resin",
+    image: "/images/bulk-wooden-engrave-plaques.jpg",
+    alt: "Bulk batch of 20 custom laser-engraved wooden portrait plaques with personalized fun titles ready to dispatch",
+    shortDescription:
+      "Custom engraved wooden portrait plaques with personal titles & awards.",
+    turnaround: "4–6 Days",
+    clientProofTag: "Bulk Office Awards",
+    packaging: "Individual protective wrap",
+    highlights: [
+      "Turn any team photo into a permanent laser-engraved wooden keepsake",
+      "Customize with fun titles or award names (e.g., Tech Whiz, Million Dollar Smile)",
+      "Popular for office farewells, annual awards, and college reunions",
+    ],
+  },
+  {
+    id: "mdf-reunion-standee",
+    name: "Custom 3D Photo MDF Tabletop Standee",
+    category: "MDF, Acrylic, Resin & Neon",
+    categorySlug: "mdf-acrylic-resin",
+    image: "/images/mdf-reunion-standee-1.jpg",
+    gallery: [
+      "/images/mdf-reunion-standee-1.jpg",
+      "/images/mdf-reunion-standee-2.jpg",
+    ],
+    alt: "Custom 3D full-body photo cutout standees mounted on round MDF wooden base with raised gold lettering for LNPS Reunion",
+    shortDescription:
+      "Custom shape photo cutout standee on an engraved MDF event base.",
+    turnaround: "4–6 Days",
+    clientProofTag: "Reunion & Event Hit",
+    packaging: "Protective foam box",
+    highlights: [
+      "High-definition photo cutout mounted upright on a sturdy MDF base",
+      "Raised gold 3D lettering for school reunions, farewells, and office awards",
+      "Custom made for any single person, couple, or family photo",
+    ],
+  },
+  {
+    id: "acrylic-krishna-led-nameplate",
+    name: "LED Backlit Frosted Acrylic Krishna Nameplate",
+    category: "MDF, Acrylic, Resin & Neon",
+    categorySlug: "mdf-acrylic-resin",
+    image: "/images/acrylic-krishna-led-nameplate.jpg",
+    alt: "Frosted glass-finish acrylic home nameplate with laser-cut black Lord Krishna silhouette, flute divider, flat number, and warm white LED backlight",
+    shortDescription:
+      "Frosted acrylic nameplate with Krishna flute cutout & warm LED backlight.",
+    turnaround: "5–7 Days",
+    clientProofTag: "LED Acrylic Work",
+    packaging: "Includes power adaptor & studs",
+    highlights: [
+      "Frosted acrylic sheet with raised black laser-cut Krishna & cursive name",
+      "Soft warm-white LED glow behind the artwork and flat number",
+      "Weather-safe finish with wall mounting spacers and adaptor included",
+    ],
+  },
+  {
+    id: "acrylic-ganesha-nameplate",
+    name: "Black & Gold Acrylic Ganesha Nameplate",
+    category: "MDF, Acrylic, Resin & Neon",
+    categorySlug: "mdf-acrylic-resin",
+    image: "/images/acrylic-ganesha-nameplate-bhatnagar.jpg",
+    alt: "Glossy black acrylic home nameplate featuring mirror-gold Ganesha artwork, house icon, flat number 235, and Bhatnagar family name",
+    shortDescription:
+      "Glossy black acrylic nameplate with mirror-gold Ganesha & family name.",
+    turnaround: "4–6 Days",
+    clientProofTag: "Acrylic Work",
+    packaging: "Scratch-free protective wrap",
+    highlights: [
+      "Jet-black acrylic base paired with raised mirror-gold Ganesha & lettering",
+      "Custom house icon, flat number, and family surname layout",
+      "Free digital layout preview before laser cutting",
+    ],
+  },
+  {
+    id: "acrylic-backlit-spiritual-nameplate",
+    name: "Custom Backlit Acrylic Spiritual Home Nameplate",
+    category: "MDF, Acrylic, Resin & Neon",
+    categorySlug: "mdf-acrylic-resin",
+    image: "/images/acrylic-backlit-nameplate-deepika.jpg",
+    alt: "Backlit black acrylic house nameplate with spiritual portrait cutout, Hindi blessing text, house number, and cursive Deepika House lettering",
+    shortDescription:
+      "Illuminated black acrylic house nameplate with portrait & Hindi/English text.",
+    turnaround: "5–7 Days",
+    clientProofTag: "Custom LED Print",
+    packaging: "Foam-cushioned box with adaptor",
+    highlights: [
+      "Custom Hindi & English lettering with backlit portrait silhouette",
+      "Ideal for housewarmings, home entrances, and studio doors",
+      "Lit-test video shared on WhatsApp before dispatch",
+    ],
+  },
+  {
+    id: "resin-om-festive-thali",
+    name: "Handmade Resin Om Festive & Pooja Thali",
+    category: "MDF, Acrylic, Resin & Neon",
+    categorySlug: "mdf-acrylic-resin",
+    image: "/images/resin-om-festive-thali.jpg",
+    alt: "Handcrafted golden-yellow translucent scalloped resin pooja thali with sculpted flowers, dried rose petals, gold flakes, pearl border, and central Om emblem",
+    shortDescription:
+      "Hand-poured golden resin pooja thali with Om center, flowers & gold flakes.",
+    turnaround: "5–7 Days",
+    clientProofTag: "Handmade Resin Work",
+    packaging: "Cushioned keepsake box",
+    highlights: [
+      "Scalloped gold-edged resin plate with real dried rose petals & pearls",
+      "Sculpted yellow blossoms and clear embossed Om center medallion",
+      "Custom colors and names available for weddings, Rakhi, and Diwali",
+    ],
+  },
+  {
+    id: "resin-purple-geode-holder",
+    name: "Handmade Purple & Gold Geode Resin Candle Holder",
+    category: "MDF, Acrylic, Resin & Neon",
+    categorySlug: "mdf-acrylic-resin",
+    image: "/images/resin-purple-geode-holder.jpg",
+    alt: "Handcrafted royal purple and metallic gold geode resin candle and diya holder with gold-painted edges, pearls, brass leaf, and white flower",
+    shortDescription:
+      "Royal purple & gold resin geode bowl with pearl trim & sculpted flower.",
+    turnaround: "5–7 Days",
+    clientProofTag: "Handmade Resin Work",
+    packaging: "Safe bubble & box packing",
+    highlights: [
+      "Hand-poured purple resin geode cup with gold-leaf accents & metallic rim",
+      "Decorated with pearl row, brass leaf, and white calla lily flower",
+      "Use as a tealight diya holder, ring tray, or festive table decor",
+    ],
+  },
+  {
+    id: "acrylic-ikonkar-sachdeva",
+    name: "Frosted Acrylic Guruji & Ik Onkar Nameplate",
+    category: "MDF, Acrylic & Resin",
+    categorySlug: "mdf-acrylic-resin",
+    image: "/images/acrylic-ikonkar-sachdeva.jpg",
+    alt: "Frosted white acrylic home nameplate with red Blessings always Guruji lettering, mirror-gold Ik Onkar emblem, family surname, and house number",
+    shortDescription:
+      "Frosted acrylic nameplate with red Guruji blessings & mirror-gold Ik Onkar.",
+    turnaround: "4–6 Days",
+    clientProofTag: "Acrylic Work",
+    packaging: "Foam-cushioned box with wall studs",
+    highlights: [
+      "Frosted acrylic base with raised red blessing script & mirror-gold letters",
+      "Custom Ek Onkar (Ik Onkar) symbol, family surname, and house number",
+      "Includes mounting studs for apartment and bungalow entrances",
+    ],
+  },
+  {
+    id: "print-anniversary-collage-calendar",
+    name: "Custom Anniversary Photo & Calendar Print Frame",
+    category: "MDF, Acrylic & Resin",
+    categorySlug: "mdf-acrylic-resin",
+    image: "/images/print-anniversary-collage-calendar.jpg",
+    alt: "Custom black printed anniversary collage frame with 4 couple photos, personalized message, floral corners, and highlighted June 16 calendar",
+    shortDescription:
+      "Custom photo collage print with couple names, wish text & date calendar.",
+    turnaround: "2–4 Days",
+    clientProofTag: "Custom Printing",
+    packaging: "Protective framed box",
+    highlights: [
+      "High-resolution custom printing with your 4 photos and heartfelt quote",
+      "Includes couple names and highlighted anniversary or birthday calendar",
+      "Available in acrylic plaque, wooden frame, or tabletop print sizes",
+    ],
+  },
+
+  // Category 4: Neon Signs & Lights (5)
+  {
+    id: "neon-happy-birthday",
+    name: "Warm White 'Happy Birthday' LED Neon Sign",
+    category: "Neon Signs & Lights",
+    categorySlug: "neon-signs",
+    image: "/images/neon-happy-birthday.jpg",
+    alt: "Warm white cursive Happy Birthday LED flex neon sign mounted on shaped clear acrylic backing",
+    shortDescription:
+      "Warm-white cursive 'Happy Birthday' LED neon on clear shaped acrylic.",
+    turnaround: "5–7 Days",
+    clientProofTag: "Event Backdrop Hit",
+    packaging: "Shock-proof foam & box with adaptor",
+    highlights: [
+      "Bright warm-white LED neon shaped cleanly on transparent acrylic",
+      "Reusable party backdrop for birthdays, photo booths, and balloon arches",
+      "Includes power adaptor and hanging holes",
+    ],
+  },
+  {
+    id: "neon-muskan-bird",
+    name: "Custom Name & Icon LED Neon Signs",
+    category: "Neon Signs & Lights",
+    categorySlug: "neon-signs",
+    image: "/images/neon-muskan-bird.jpg",
+    gallery: ["/images/neon-muskan-bird.jpg", "/images/neon-akshiv-blue.jpg"],
+    alt: "Custom LED neon name signs in two-tone warm white with blue bird and bright blue script mounted on black acrylic",
+    shortDescription:
+      "Custom cursive name LED neon signs on clear or black acrylic backing.",
+    turnaround: "6–8 Days",
+    clientProofTag: "2 Real Styles",
+    packaging: "Safe cushioned box with adaptor",
+    highlights: [
+      "Pair any custom name with an icon or choose a bold black acrylic base",
+      "Pick warm white, ice blue, pink, or custom two-color LED glow",
+      "Works on bedroom walls, garden backdrops, and café corners",
+    ],
+  },
+  {
+    id: "neon-shop-lm",
+    name: "Custom Shop & Business Logo LED Neon Sign",
+    category: "Neon Signs & Lights",
+    categorySlug: "neon-signs",
+    image: "/images/neon-shop-lm.jpg",
+    alt: "Large warm white custom business LED neon sign featuring LM initials and full shop name LaLa Ram Manoj Kumar",
+    shortDescription:
+      "Large warm-white LED neon shop sign with brand initials & business name.",
+    turnaround: "6–9 Days",
+    clientProofTag: "Shop & Office Sign",
+    packaging: "Heavy-duty protected crate/box",
+    highlights: [
+      "Custom fabricated with your brand monogram and full store/office name",
+      "High-brightness LED tubing visible clearly from across the street",
+      "Ideal for showrooms, salons, offices, studios, and restaurants",
+    ],
+  },
+  {
+    id: "neon-shelby-social",
+    name: "Desk Name & Social Media LED Neon Icons",
+    category: "Neon Signs & Lights",
+    categorySlug: "neon-signs",
+    image: "/images/neon-shelby-social.jpg",
+    alt: "Ice-blue script name LED neon desk plaque Shelby with standoff screws and glowing multi-color social media logo neon icons",
+    shortDescription:
+      "Custom desk name neon sign & multi-color social media logo neon lights.",
+    turnaround: "5–8 Days",
+    clientProofTag: "Creator & Studio Sign",
+    packaging: "Protected box with wall studs & adaptor",
+    highlights: [
+      "Custom name neon plaque mounted on clear acrylic with metal wall standoffs",
+      "Order custom Instagram, YouTube, WhatsApp, LinkedIn, or shop logo neon icons",
+      "Great for content creators, reception desks, and office walls",
+    ],
+  },
+  {
+    id: "custom-neon-monogram",
+    name: "Custom Two-Color LED Neon Monogram",
+    category: "Neon Signs & Lights",
+    categorySlug: "neon-signs",
+    image: "/images/custom-neon-monogram.jpg",
+    alt: "Glowing two-color LED neon letters sign mounted on clear acrylic for an event backdrop",
+    shortDescription:
+      "Glowing two-color LED neon initials on a clear board for wedding stages.",
+    turnaround: "6–9 Days",
+    clientProofTag: "Wedding Stage Favorite",
+    packaging: "Safe foam and box packing",
+    highlights: [
+      "Custom initials, couple names, or brand logos in your chosen colors",
+      "Safe cool-touch LED lights mounted on a clear 5mm acrylic sheet",
+      "Full video test shared on WhatsApp before shipping",
+    ],
+  },
+
+  // Category 4: Keychains & Accessories (6)
   {
     id: "accessories-leatherette-set",
     name: "Personalized Leatherette Wallets, Covers & Cases",
@@ -351,7 +658,25 @@ export const PRODUCTS: ProductItem[] = [
     ],
   },
 
-  // Category 4: Wedding & Couple Gifts (5)
+  // Category 5: Wedding & Couple Gifts (5)
+  {
+    id: "necklace-couple-bulk-batch",
+    name: "Custom Couple Name Necklaces & Mangalsutras",
+    category: "Wedding & Couple Gifts",
+    categorySlug: "personal-gifts",
+    image: "/images/necklace-couple-bulk-batch.jpg",
+    alt: "Bulk batch of 18 custom gold-finish couple name necklaces and mangalsutras with crown, peacock feather, and heart motifs",
+    shortDescription:
+      "Gold-finish couple name necklaces & mangalsutras in crown & heart designs.",
+    turnaround: "3–5 Days",
+    clientProofTag: "Bulk & Single Orders",
+    packaging: "Velvet card & pouch",
+    highlights: [
+      "Customize with any two names in crown, peacock feather, or infinity heart styles",
+      "Clean laser-cut gold finish ready within 3–5 days",
+      "Available for single gifts as well as bulk boutique or wedding orders",
+    ],
+  },
   {
     id: "hoop-wedding-embroidery-calendar",
     name: "Handmade Wedding Embroidery Hoop Calendar",
@@ -421,25 +746,8 @@ export const PRODUCTS: ProductItem[] = [
       "Thoughtful gift for anniversaries, engagements, and best friends",
     ],
   },
-  {
-    id: "custom-neon-monogram",
-    name: "Custom Two-Color LED Neon Name Sign",
-    category: "Wedding & Couple Gifts",
-    categorySlug: "personal-gifts",
-    image: "/images/custom-neon-monogram.jpg",
-    alt: "Glowing two-color LED neon letters sign mounted on clear acrylic for an event backdrop",
-    shortDescription:
-      "Glowing two-color LED neon letters on a clear board for events and walls.",
-    turnaround: "6–9 Days",
-    packaging: "Safe foam and box packing",
-    highlights: [
-      "Custom initials, couple names, or brand logos in your chosen colors",
-      "Safe cool-touch LED lights mounted on a clear 5mm acrylic sheet",
-      "Full video test shared on WhatsApp before shipping",
-    ],
-  },
 
-  // Category 5: T-Shirts, Pouches & Kids (4)
+  // Category 6: T-Shirts, Pouches & Kids (4)
   {
     id: "polo-indian-desire-team",
     name: "Custom Team Collar Polo T-Shirts",
@@ -537,6 +845,24 @@ export const CATEGORY_EXPLORE_CARDS: CategoryExploreCard[] = [
     whatsappSubject: "Custom Corporate & Festive Gift Hampers",
   },
   {
+    id: "more-mdf-acrylic-resin",
+    categorySlug: "mdf-acrylic-resin",
+    title: "DIY MDF Cutouts, Dream Catcher Stands & Printing",
+    subtitle:
+      "Ask for DIY MDF cutouts, dream catcher MDF stands, custom resin trays, acrylic nameplates, and all types of custom printing works.",
+    sampleColors: ["Natural Wood", "Matte Black", "Gold", "Frosted White", "Royal Purple"],
+    whatsappSubject: "DIY MDF Cutouts, Dream Catcher MDF Stand, Acrylic, Resin & Printing Works",
+  },
+  {
+    id: "more-neon-signs",
+    categorySlug: "neon-signs",
+    title: "Custom Neon Signs in Any Font, Logo & Size",
+    subtitle:
+      "Send your shop name, couple initials, birthday phrase, or brand logo on WhatsApp for a free neon size & color preview.",
+    sampleColors: ["Warm White", "Ice Blue", "Blush Pink", "Gold", "Royal Purple"],
+    whatsappSubject: "Custom LED Neon Signs, Shop Boards & Event Backdrops",
+  },
+  {
     id: "more-keychains",
     categorySlug: "keychains-accessories",
     title: "More Keychains, Wallets & Covers",
@@ -550,7 +876,7 @@ export const CATEGORY_EXPLORE_CARDS: CategoryExploreCard[] = [
     categorySlug: "personal-gifts",
     title: "More Wedding, Couple & Name Gifts",
     subtitle:
-      "Ask for custom couple frames, engraved plaques, rings, embroidery hoops, and neon signs.",
+      "Ask for custom couple frames, engraved plaques, rings, embroidery hoops, and wedding favors.",
     sampleColors: ["Warm Gold", "Silver", "Natural Wood", "Warm White", "Blush Pink"],
     whatsappSubject: "Wedding, Couple Rings & Personalized Name Gifts",
   },
@@ -562,6 +888,166 @@ export const CATEGORY_EXPLORE_CARDS: CategoryExploreCard[] = [
       "Available in 12+ t-shirt colors, custom boutique pouches, kids bags, and school labels.",
     sampleColors: ["Maroon", "Black", "White", "Navy", "Yellow", "Natural"],
     whatsappSubject: "Team Polos, Custom Pouches & Kids Gifts",
+  },
+];
+
+export interface ClientScreenshot {
+  id: string;
+  clientName: string;
+  orderItem: string;
+  quote: string;
+  image: string;
+  alt: string;
+}
+
+export const CLIENT_SCREENSHOTS: ClientScreenshot[] = [
+  {
+    id: "shot-khalid",
+    clientName: "Khalid & Shabeena",
+    orderItem: "Custom Couple Name Pendant",
+    quote: "Received! Very nice, thanks—quality is very nice!",
+    image: "/images/testimonial-khalid-necklace.jpg",
+    alt: "Instagram review screenshot showing custom gold Khalid Shabeena crown pendant and positive feedback",
+  },
+  {
+    id: "shot-deep",
+    clientName: "Deep",
+    orderItem: "Custom Silver & Gold Name Pendants",
+    quote:
+      "Order approved and completed within 3 days—thank you for trusting us!",
+    image: "/images/testimonial-deep-pendant.jpg",
+    alt: "Instagram DM screenshot showing 3-day fast dispatch of custom silver Deep name pendant",
+  },
+  {
+    id: "shot-annu",
+    clientName: "Annu",
+    orderItem: "Custom Flute Name Pendant & Parcel",
+    quote:
+      "Nice, thanks! Delivered with tracked parcel label and protective card.",
+    image: "/images/testimonial-annu-pendant.jpg",
+    alt: "WhatsApp review showing courier parcel label and custom gold Annu flute pendant",
+  },
+  {
+    id: "shot-shubhmani-neon",
+    clientName: "Shubhmani",
+    orderItem: "Custom Pink LED Neon Name Sign",
+    quote: "Bohot sundar hai sachii mein, dil khush ho gya dekh kar!",
+    image: "/images/testimonial-shubhmani-neon.jpg",
+    alt: "WhatsApp client review screenshot showing glowing pink Shubhmani LED neon sign and happy feedback",
+  },
+  {
+    id: "shot-bday-neon",
+    clientName: "Birthday Event Client",
+    orderItem: "Crown & Name LED Neon Sign",
+    quote:
+      "Thank you so much for making my baby's birthday special for this lovely gift. We all like it!",
+    image: "/images/testimonial-bday-neon-review.jpg",
+    alt: "WhatsApp feedback screenshot with birthday wall photo showing glowing crown and pink neon name sign",
+  },
+  {
+    id: "shot-leather-dm",
+    clientName: "Instagram Client",
+    orderItem: "Brown 4-Piece Leatherette Travel Gift Box",
+    quote:
+      "Thank you, the quality of the product is good I like it. Exactly delivered on time!",
+    image: "/images/testimonial-leather-box-dm.jpg",
+    alt: "Instagram DM client review showing brown personalized travel gift box and #HAPPYCUSTOMER tag",
+  },
+  {
+    id: "shot-tanisha",
+    clientName: "Tanisha Tyagi (@tanishatyagi_16)",
+    orderItem: "Custom Leatherette Gift Box & Rakhi",
+    quote:
+      "I ordered this for my brother for Rakhi and the quality is amazing. Customised Rakhi is also too good!",
+    image: "/images/testimonial-tanisha-rakhi-box.jpg",
+    alt: "Instagram story review by Tanisha Tyagi holding custom Aditya leatherette gift box and Rakhi",
+  },
+  {
+    id: "shot-malti",
+    clientName: "Malti",
+    orderItem: "Custom Hindi Name Metal Keychains",
+    quote:
+      "Beautiful design and excellent quality, a perfect keepsake—loved the finish and durability. Highly recommended!",
+    image: "/images/testimonial-malti-keychains.jpg",
+    alt: "WhatsApp review praising custom Hindi engraved Pandit and Mannat metal keychains",
+  },
+  {
+    id: "shot-sunil",
+    clientName: "Sunil & Nidhika",
+    orderItem: "Shiprocket Tracked Order Delivery",
+    quote: "Bahut bahut acha hai. Thanks Gifts of Love and all staff!",
+    image: "/images/testimonial-sunil-shiprocket.jpg",
+    alt: "WhatsApp screenshot showing live Shiprocket tracking link and happy delivery feedback",
+  },
+  {
+    id: "shot-aachal",
+    clientName: "Aachal",
+    orderItem: "Custom Name Leather Wallet Unboxing",
+    quote:
+      "Shared her live unboxing video right after receiving the parcel — Thank you so much!",
+    image: "/images/testimonial-aachal-wallet.jpg",
+    alt: "WhatsApp review with unboxing video of custom brown leatherette wallet",
+  },
+  {
+    id: "shot-chetna",
+    clientName: "Chetna",
+    orderItem: "Custom LED Neon Name Sign (Mohit)",
+    quote:
+      "Custom crown & name LED neon sign tested with power adaptor before shipping.",
+    image: "/images/testimonial-chetna-neon.jpg",
+    alt: "WhatsApp chat screenshot showing glowing blue and gold crown Mohit LED neon sign",
+  },
+  {
+    id: "shot-sakshi",
+    clientName: "Sakshi",
+    orderItem: "Custom Kids Holi Name T-Shirt",
+    quote: "Thanks for making her happy!",
+    image: "/images/testimonial-sakshi-holi-tshirt.jpg",
+    alt: "WhatsApp review photo of happy child wearing custom Happy Holi Myra t-shirt",
+  },
+  {
+    id: "shot-rohit",
+    clientName: "Rohit & Ishika",
+    orderItem: "Custom Necklace Set",
+    quote:
+      "Bilkul perfect hai — quality to necklace ki bahot hi jyada badhiya hai.",
+    image: "/images/testimonial-rohit-necklace.jpg",
+    alt: "WhatsApp feedback praising polish and quality of custom necklace",
+  },
+];
+
+export const PAYMENT_PROOFS: ClientScreenshot[] = [
+  {
+    id: "pay-1",
+    clientName: "Shivani • Custom Name Order",
+    orderItem: "Booking & Design Confirmed",
+    quote: "UPI booking confirmed with custom 'Anjali' crown floral design preview.",
+    image: "/images/payment-proof-1.jpg",
+    alt: "WhatsApp booking confirmation and custom Anjali design preview",
+  },
+  {
+    id: "pay-3",
+    clientName: "Order ID #9891 • Custom Cutout",
+    orderItem: "Rough Design Shared First",
+    quote: "Booking received and rough design preview shared before cutting.",
+    image: "/images/payment-proof-3.jpg",
+    alt: "WhatsApp chat showing order booking and rough birthday cutout design shared first",
+  },
+  {
+    id: "pay-2",
+    clientName: "Verified PhonePe Booking",
+    orderItem: "Direct Studio UPI (+91 8851923181)",
+    quote: "Direct verified booking to Apoorva Jauhari with instant receipt.",
+    image: "/images/payment-proof-2.jpg",
+    alt: "WhatsApp chat confirming direct PhonePe payment to Apoorva Jauhari",
+  },
+  {
+    id: "pay-4",
+    clientName: "Instagram DM Order Booking",
+    orderItem: "Design Details Approved",
+    quote: "Payment confirmed on Instagram DM with name & design details.",
+    image: "/images/payment-proof-4.jpg",
+    alt: "Instagram DM confirming payment to Apoorva Jauhari and custom design details",
   },
 ];
 
@@ -603,6 +1089,45 @@ export const VERIFIED_DISPATCHES: DispatchedOrder[] = [
     clientQuote:
       "Very neat finishing across the whole batch. Everything arrived nicely packed inside individual gift boxes.",
     clientRole: "Verified Firm Order",
+  },
+  {
+    id: "dispatch-bulk-bottles",
+    clientName: "13-Piece Custom Name Bottle Batch",
+    orderTitle: "Personalized Matte Black Temperature Bottles",
+    city: "Bulk Order Ready to Dispatch",
+    image: "/images/bulk-bottles-names.jpg",
+    alt: "13 matte black vacuum bottles engraved with individual names lined up ready for dispatch",
+    summary:
+      "Each matte black bottle individually laser-engraved from the client's WhatsApp name list (Swarit, Harsh, Anaya, Shaurya, and more).",
+    clientQuote:
+      "Checked all 13 spellings and font styling directly on WhatsApp before engraving and dispatch.",
+    clientRole: "Verified Bulk Client Order",
+  },
+  {
+    id: "dispatch-bulk-plaques",
+    clientName: "20+ Wooden Portrait & Award Plaques",
+    orderTitle: "Custom Laser-Engraved Team Keepsakes",
+    city: "Office & Farewell Bulk Batch",
+    image: "/images/bulk-wooden-engrave-plaques.jpg",
+    alt: "20 custom laser-engraved wooden portrait plaques with personalized titles ready to dispatch",
+    summary:
+      "Every wooden plaque engraved with a different team member's portrait sketch and fun award title, checked and packed together.",
+    clientQuote:
+      "All 20 custom portraits and titles came out sharp on wood—ready to hand out at our event.",
+    clientRole: "Verified Corporate / Event Batch",
+  },
+  {
+    id: "dispatch-bulk-necklaces",
+    clientName: "18-Piece Couple Name Pendants Batch",
+    orderTitle: "Custom Gold-Finish Mangalsutras & Necklaces",
+    city: "Bulk Jewelry Dispatch",
+    image: "/images/necklace-couple-bulk-batch.jpg",
+    alt: "18 custom gold-finish couple name necklaces and mangalsutras packed on display cards",
+    summary:
+      "Bulk custom order across crown, peacock feather, and heart styles—all packed cleanly on individual display cards.",
+    clientQuote:
+      "Every single couple name spelling and motif finished neatly on time.",
+    clientRole: "Verified Bulk Order",
   },
   {
     id: "dispatch-fmg",

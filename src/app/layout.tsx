@@ -81,18 +81,21 @@ export const metadata: Metadata = {
     template: "%s | Gifts of Love",
   },
   description:
-    "Trusted corporate gifting company in India run by Apoorva. Custom logo office diaries, employee welcome kits, steel flask gift sets (LIC, CA Venkatesh & Co., FMG), Diwali corporate hampers, custom keychains, and branded team t-shirts (Indian Desire) with free design previews before printing.",
+    "Trusted corporate and custom gifting company in India run by Apoorva. Custom logo office diaries, steel flask sets (LIC, CA Venkatesh & Co., FMG), Diwali hampers, MDF cutouts & dream catcher stands, acrylic LED nameplates, resin art, neon signs, keychains, and team polos with free design previews.",
   keywords: [
     "corporate gifting India",
     "corporate gifting company in Delhi",
+    "bulk personalized corporate gifts",
     "customized corporate gifts for employees",
     "corporate gift hampers for clients",
     "branded office diaries and pen gift sets",
-    "employee welcome kit India",
-    "Diwali corporate gift boxes",
-    "custom logo steel flask and mug set",
+    "custom name steel bottles bulk order",
+    "laser engraved wooden portrait award plaques",
+    "MDF cutouts and dream catcher MDF stand",
+    "acrylic LED home nameplate India",
+    "handmade resin pooja thali and geode art",
+    "custom LED neon signs and shop boards",
     "personalized keychains and leatherette wallets",
-    "custom branded office polo t-shirts",
     "Gifts of Love Apoorva",
     "giftsoflove___",
   ],
@@ -111,7 +114,7 @@ export const metadata: Metadata = {
     title:
       "Gifts of Love | Corporate Gifting & Custom Office Gift Sets Across India",
     description:
-      "100+ corporate & event clients. Order custom office diaries, steel flask sets, Diwali hampers, keychains, and team polos directly on WhatsApp (+91 8851923181) with free design preview before printing.",
+      "500+ corporate & event customers. Order custom office diaries, steel flask sets, Diwali hampers, keychains, and team polos directly on WhatsApp (+91 8851923181) with free design preview before printing.",
     images: [
       {
         url: "/images/hamper-executive-appreciation.jpg",
@@ -188,6 +191,10 @@ export default function RootLayout({
         {
           "@type": "OfferCatalog",
           name: "Executive, Diwali & Client Appreciation Gift Hampers",
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "MDF Cutouts, Dream Catcher Stands, Acrylic LED Nameplates, Resin & Neon Signs",
         },
         {
           "@type": "OfferCatalog",

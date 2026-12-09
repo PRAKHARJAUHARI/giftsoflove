@@ -25,8 +25,8 @@ export default function HeroSection() {
 
             <p className="text-sm sm:text-base text-beige/85 leading-relaxed max-w-lg">
               {BRAND.name} is a trusted corporate gifting studio run by{" "}
-              {BRAND.founder}, serving {BRAND.verifiedClientsCount} companies and
-              event clients across India. Order custom office diaries, steel
+              {BRAND.founder}, serving {BRAND.verifiedClientsCount} happy
+              customers across India. Order custom office diaries, steel
               flask sets, employee welcome hampers, and branded polos directly
               on WhatsApp with free design previews.
             </p>
