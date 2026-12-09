@@ -12,7 +12,7 @@ export const BRAND = {
 } as const;
 
 export const getWhatsAppProductLink = (productName: string) => {
-  const message = `Hi Gifts of Love! I visited your website and want to ask about customizing "${productName}". Please share the price, printing options, and minimum order quantity.`;
+  const message = `Hi Gifts of Love! I visited your website and want to ask about customizing "${productName}". Please share the price and customization options.`;
   return `https://wa.me/918851923181?text=${encodeURIComponent(message)}`;
 };
 
@@ -24,6 +24,6 @@ export const getWhatsAppMoreDesignsLink = (referenceName: string) => {
 export const getWhatsAppGeneralLink = (customMessage?: string) => {
   const message =
     customMessage ??
-    "Hi Apoorva / Gifts of Love! I visited your website and would like to ask about custom gifts and see more designs on WhatsApp.";
+    "Hi Apoorva / Gifts of Love! I visited your website and would like to ask about custom corporate or event gifts and see more designs on WhatsApp.";
   return `https://wa.me/918851923181?text=${encodeURIComponent(message)}`;
 };

@@ -4,18 +4,18 @@ import { BRAND } from "@/lib/whatsapp";
 const GUARANTEES = [
   {
     label: "100+ Happy Clients",
-    detail: "Offices, colleges & family events",
+    detail: "Corporate teams, colleges & events",
   },
   {
     label: "Free Design Preview",
-    detail: "See your logo on the gift before printing",
+    detail: "See your company logo before printing",
   },
   {
     label: "Packing Video & Tracking",
     detail: "Box photos and courier link on WhatsApp",
   },
   {
-    label: `Talk Directly to ${BRAND.founder}`,
+    label: `Direct Access to ${BRAND.founder}`,
     detail: `Call or WhatsApp at ${BRAND.phoneDisplay}`,
   },
 ];
@@ -23,11 +23,11 @@ const GUARANTEES = [
 export default function TrustStrip() {
   return (
     <section
-      aria-label="Why Clients Trust Us"
+      aria-label="Why Companies Trust Gifts of Love"
       className="bg-beige text-forest border-y border-forest/15"
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-7">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {GUARANTEES.map((item) => (
             <div
               key={item.label}

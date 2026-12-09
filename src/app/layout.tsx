@@ -72,26 +72,33 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  alternates: {
+    canonical: SITE_URL,
+  },
   title: {
     default:
-      "Gifts of Love | Custom Office & Event Gifts by Apoorva (+91 8851923181)",
+      "Gifts of Love | Corporate Gifting India — Custom Diaries, Flasks & Gift Hampers",
     template: "%s | Gifts of Love",
   },
   description:
-    "Custom office and event gifting studio run by Apoorva. Order directly on WhatsApp (+91 8851923181) for custom diaries & pens, steel flask sets (LIC), printed t-shirts & caps (Eco Club, Ink & Lenses), and LED neon signs with free design previews before printing.",
+    "Trusted corporate gifting company in India run by Apoorva. Custom logo office diaries, employee welcome kits, steel flask gift sets (LIC, CA Venkatesh & Co., FMG), Diwali corporate hampers, custom keychains, and branded team t-shirts (Indian Desire) with free design previews before printing.",
   keywords: [
-    "Gifts of Love",
-    "custom corporate gifts India",
-    "custom office diaries and pens",
-    "custom steel flask and mug gift box",
-    "custom printed office polo t-shirts",
-    "custom LED neon name sign India",
-    "order custom gifts on WhatsApp",
-    "Apoorva Gifts of Love",
+    "corporate gifting India",
+    "corporate gifting company in Delhi",
+    "customized corporate gifts for employees",
+    "corporate gift hampers for clients",
+    "branded office diaries and pen gift sets",
+    "employee welcome kit India",
+    "Diwali corporate gift boxes",
+    "custom logo steel flask and mug set",
+    "personalized keychains and leatherette wallets",
+    "custom branded office polo t-shirts",
+    "Gifts of Love Apoorva",
     "giftsoflove___",
   ],
   authors: [{ name: BRAND.founder }],
   creator: BRAND.name,
+  publisher: BRAND.name,
   icons: {
     icon: "/images/logo.jpg",
     apple: "/images/logo.jpg",
@@ -101,28 +108,35 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: SITE_URL,
     siteName: BRAND.name,
-    title: "Gifts of Love | Custom Office & Event Gifts by Apoorva",
+    title:
+      "Gifts of Love | Corporate Gifting & Custom Office Gift Sets Across India",
     description:
-      "100+ happy clients. Talk directly on WhatsApp (+91 8851923181), check your free design preview before printing, and get packing video & delivery tracking.",
+      "100+ corporate & event clients. Order custom office diaries, steel flask sets, Diwali hampers, keychains, and team polos directly on WhatsApp (+91 8851923181) with free design preview before printing.",
     images: [
       {
-        url: "/images/flask-mug-combo-lic.jpg",
+        url: "/images/hamper-executive-appreciation.jpg",
         width: 1200,
         height: 900,
-        alt: "Gifts of Love custom steel flask and mug gift boxes made for LIC",
+        alt: "Gifts of Love corporate appreciation gift hamper box with diary, tumbler, and pen",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gifts of Love | Custom Office & Event Gifts",
+    title: "Gifts of Love | Corporate Gifting & Custom Office Gifts India",
     description:
-      "Custom office diaries, steel flask sets, printed t-shirts & caps, and LED neon signs. Free design preview before printing.",
-    images: ["/images/flask-mug-combo-lic.jpg"],
+      "Custom corporate gift hampers, logo diaries, steel flask combos, keychains & team uniforms. Free design preview before printing.",
+    images: ["/images/hamper-executive-appreciation.jpg"],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 
@@ -136,19 +150,58 @@ export default function RootLayout({
     "@type": "LocalBusiness",
     name: BRAND.name,
     description:
-      "Custom office and event gifting studio run by Apoorva specializing in personalized office diaries, steel flask & mug gift boxes, printed t-shirts & caps, and LED neon signs.",
+      "Corporate gifting studio in India run by Apoorva specializing in custom logo office diaries, employee welcome kits, steel flask & mug gift boxes, festive corporate hampers, personalized keychains, and branded team apparel.",
     url: SITE_URL,
+    image: `${SITE_URL}/images/logo.jpg`,
     telephone: "+91-8851923181",
+    priceRange: "$$",
     founder: {
       "@type": "Person",
       name: BRAND.founder,
     },
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: "+91-8851923181",
+      contactType: "sales",
+      areaServed: "IN",
+      availableLanguage: ["English", "Hindi"],
+    },
     sameAs: [BRAND.instagramUrl, BRAND.youtubeUrl],
-    areaServed: "IN",
+    areaServed: {
+      "@type": "Country",
+      name: "India",
+    },
     address: {
       "@type": "PostalAddress",
       addressLocality: "New Delhi",
+      addressRegion: "DL",
       addressCountry: "IN",
+    },
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Corporate & Custom Gifting Catalog",
+      itemListElement: [
+        {
+          "@type": "OfferCatalog",
+          name: "Corporate Diaries, Pens & Steel Flask Gift Sets",
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "Executive, Diwali & Client Appreciation Gift Hampers",
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "Custom Keychains, Wallets, Passport & Eyewear Covers",
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "Custom Branded Team Polo T-Shirts & Boutique Pouches",
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "Wedding, Couple & Kids Personalized Gifts",
+        },
+      ],
     },
   };
 
